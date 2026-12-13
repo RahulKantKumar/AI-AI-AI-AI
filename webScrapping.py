@@ -27,7 +27,7 @@ text_content = " ".join([p.text for p in paragraphs[:2]])  # First 5 paragraphs
 # print("Sample Content Extracted:", text_content[:500], "...")
 
 
-client = genai.Client(api_key="AQ.Ab8RN6JhNjIVQfL3mVjeqcB7i4aotcGRj5BET8EQBDw-HW2sJQ")
+client = genai.Client(api_key="AQ.Ab8RN6JhNjIVQfL3mVjeqcB7i4aotcGRj5BET8EQBDw-xxxxxx")
 
 interaction = client.interactions.create(
     model="gemini-3.5-flash-lite",
