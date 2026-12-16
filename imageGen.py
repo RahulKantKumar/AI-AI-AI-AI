@@ -1,7 +1,12 @@
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-client = genai.Client(api_key="AQ.Ab8RN6JhNjIVQfL3mVjeqcB7i4aotcGRj5BET8EQBDw-HW2sJQ")
+load_dotenv(Path(__file__).resolve().parent / ".env")
+client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY"))
 
 uploaded_file = client.files.upload(file = 'C:/Development/Image_1.jpg')
 

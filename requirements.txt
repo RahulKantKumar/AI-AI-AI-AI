@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+google-genai
+python-dotenv
+beautifulsoup4
+requests

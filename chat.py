@@ -1,6 +1,12 @@
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
 from google import genai
 
-client = genai.Client(api_key="AQ.Ab8RN6JhNjIVQfL3mVjeqcB7i4aotcGRj5BET8EQBDw-HW2sJQ")
+load_dotenv(Path(__file__).resolve().parent / ".env")
+
+client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY"))
 # # Use the chat interface to automatically handle multi-turn conversation history
 chat = client.chats.create(
     model="gemini-3.5-flash-lite",
